@@ -1,6 +1,6 @@
 # About Collaborative Git
 
-**Flow from branch to main**
+**Flow from branch to main [update main with branch]**
 
 1. Create & Move to branch
 ```console
@@ -18,18 +18,18 @@ git checkout main
 git merge <name_of_branch>
 git push
 ```
-
-**Flow from forked repo to original repo**
+**Flow from main branch to custom branch [update branch with main]**
+```console
+git checkout <name_of_branch>
+git fetch origin       
+git merge origin/master
+```
+**Flow from forked repo to original repo [update original repo with forked repo]**
 1. Update main branch of forked repo.
 2. pull request.
 
-**Flow from main branch to custom branch <name_of_branch>: UPDATE**
-
-```console
-git checkout <name_of_branch>      
-git fetch origin        
-git merge origin/master
-```
+**Flow from original repo to forked repo [update forked repo with original repo]**
+1. Synchronize
 
 
 

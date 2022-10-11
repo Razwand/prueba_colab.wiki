@@ -22,7 +22,7 @@ git push
 ```console
 git checkout <name_of_branch>
 git fetch origin       
-git merge origin/master
+git merge origin/main
 ```
 **Flow from forked repo to original repo [update original repo with forked repo]**
 1. Update main branch of forked repo.

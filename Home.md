@@ -1,5 +1,8 @@
 # About Collaborative Git
 
+![image](https://user-images.githubusercontent.com/10197083/195139244-606f8d80-880a-45df-a4be-3b2e9de9f59e.png)
+
+
 **Flow from branch to main [update main with branch]**
 
 1. Create & Move to branch
